@@ -1,5 +1,5 @@
 LetterCracker — Broken Link Report
-Generated: 2026-12-07T17:50:31.913Z
+Generated: 2026-12-08T17:25:02.549Z
 Total checked: 16
 Broken / errors: 0
 
